@@ -74,28 +74,12 @@
   }
 </style>
 
-<script>
-(() => {
-  const theme = new URLSearchParams(window.location.search).get("theme");
-  if (theme !== "light" && theme !== "dark") return;
-  document.documentElement.dataset.theme = theme;
-  document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll("a[href]").forEach((link) => {
-      const url = new URL(link.getAttribute("href"), window.location.href);
-      if (url.origin === window.location.origin &&
-          /\/(legal-notice|privacy-policy|terms-of-use)(-de)?\.html$/.test(url.pathname)) {
-        url.searchParams.set("theme", theme);
-        link.href = url.href;
-      }
-    });
-  });
-})();
-</script>
+<script src="legal-navigation.js"></script>
   
 </head>
 <body>
   <main>
-<nav aria-label="Language / Sprache" style="text-align:right; margin-bottom:20px"><a href="terms-of-use.html" lang="en" hreflang="en">English</a> · <span lang="de" aria-current="page">Deutsch</span></nav>
+<nav id="legal-languages" data-document="terms-of-use" aria-label="Sprache" style="text-align:right; margin-bottom:20px"><a lang="en" hreflang="en" href="terms-of-use.html">English</a></nav>
     <header>
       <p class="app-name">Stop trying to be special</p>
       <h1>Nutzungsbedingungen</h1>
