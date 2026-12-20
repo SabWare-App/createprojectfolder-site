@@ -2,11 +2,11 @@
   "use strict";
 
   // Erst freischalten, wenn alle drei HTML-Dateien der Sprache vorhanden sind.
-  // Beispiel für Französisch: ["fr", "Français"],
   const languages = [
     ["en", "English"],
     ["de", "Deutsch"],
     ["it", "Italiano"],
+    ["fr", "Français"],
   ];
 
   const documents = ["legal-notice", "privacy-policy", "terms-of-use"];
