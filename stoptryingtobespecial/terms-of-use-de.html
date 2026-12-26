@@ -44,7 +44,15 @@
       overflow-wrap: anywhere;
     }
     .app-name { margin: 0; color: var(--muted); }
-    h1 { margin: 8px 0 24px; font-size: 2rem; line-height: 1.2; }
+    h1 {
+      margin: 8px 0 24px;
+      font-size: clamp(1.25rem, 6.1vw, 2rem);
+      line-height: 1.2;
+      overflow-wrap: break-word;
+      word-break: normal;
+      -webkit-hyphens: manual;
+      hyphens: manual;
+    }
     h2 { margin-top: 28px; font-size: 1.2rem; line-height: 1.4; }
     address { font-style: normal; }
     a { color: var(--accent); text-underline-offset: 3px; }
@@ -82,7 +90,7 @@
 <nav id="legal-languages" data-document="terms-of-use" aria-label="Sprache" style="text-align:right; margin-bottom:20px"><a lang="en" hreflang="en" href="terms-of-use.html">English</a></nav>
     <header>
       <p class="app-name">Stop trying to be special</p>
-      <h1>Nutzungsbedingungen</h1>
+      <h1>Nutzungs&shy;bedingungen</h1>
     </header>
 
 <p>Stand: 1. November 2026</p>
