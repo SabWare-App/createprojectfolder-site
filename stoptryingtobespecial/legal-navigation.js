@@ -7,6 +7,7 @@
     ["de", "Deutsch"],
     ["it", "Italiano"],
     ["fr", "Français"],
+    ["es", "Español"],
   ];
 
   const documents = ["legal-notice", "privacy-policy", "terms-of-use"];
