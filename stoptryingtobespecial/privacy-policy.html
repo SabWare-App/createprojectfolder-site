@@ -206,18 +206,13 @@ used to show whether that export matches the current entry.</li>
 
     <h2>4. Android backup and device transfer</h2>
 
-    <p>
-      The app currently permits Android's operating-system backup
-      features. Depending on your device, system provider, account and
-      settings, Android may include the app's database and preferences
-      in a cloud backup or transfer them to another device.
-    </p>
+    <p>In versions of the app that offer manual backup and restore, Android can automatically back up three settings to the cloud: your colour scheme, your acceptance of the Terms of Use and your progress through the walkthrough. If you use Google’s backup service, this backup may be linked to your Google Account.</p>
 
-    <p>
-      On devices using Google's backup service, this may involve
-      storage associated with your Google Account. Other manufacturers
-      may offer their own transfer or backup services.
-    </p>
+<p>The app excludes your reflections, including drafts, selected points and notes, from Android’s automatic cloud backup. It also excludes records of text exports, manual backups and update notices. Older backups may still contain personal content.</p>
+
+<p>To restore your reflections without your old device, create a manual JSON backup and keep it in a private location you can access without that device (section 5c). You decide whether to use cloud storage for this file.</p>
+
+<p>When you transfer data directly to another device, Android may also transfer your reflections and notes, depending on the system version, device and settings. Some manufacturers offer their own transfer or backup services.</p>
 
     <p>
       These features are provided by the operating system or relevant
@@ -267,7 +262,9 @@ used to show whether that export matches the current entry.</li>
     
   <p>You can export one reflection or select several reflections for a combined plain-text file. The file contains each entry's day or period, completion status, selected checklist points with their original numbers and text, and any note. You choose the filename and storage location through Android's file picker.</p>
 <p>The app temporarily stores the export content and the corresponding entry identifiers and content fingerprints in its private cache while preparing and saving the file. It normally removes these copies after completion or cancellation. Copies left after an interruption may remain until the app or Android clears them; the app removes abandoned copies older than 24 hours when another export is prepared.</p>
-<p>After successful export, the app records the export time and a content fingerprint locally for each included entry. These records are retained with the entry until it is deleted or the local app data is removed, and may be replaced by a later export record. They let the app distinguish an exported current version from content changed since export. They do not confirm that the exported file still exists. Android backup may include these database records as described in section 4.</p>
+<p>After successful export, the app records the export time and a content fingerprint locally for each included entry. 
+  These records are retained with the entry until it is deleted or the local app data is removed, and may be replaced by a later export record. 
+  They let the app distinguish an exported current version from content changed since export. They do not confirm that the exported file still exists.</p>
 <p>Exporting is initiated by you. Where the GDPR applies to this processing for which we are responsible, the legal basis is Article 6(1)(b), providing the export function you request and its status information. No export or export-status record is sent to an app server operated by us.</p>
 <p>If you select a cloud storage provider, that provider may receive and process the exported content under its own terms and privacy information. The resulting file is outside the app's private storage. Anyone with access to it may be able to read your selections and notes. Manage its access and deletion in your chosen storage service. Deleting entries or uninstalling the app does not automatically delete exported files.</p>
 <p>Text exports are readable copies and cannot currently be imported back into the app.</p>
@@ -275,20 +272,24 @@ used to show whether that export matches the current entry.</li>
     <h2>5b. Google Play update notices</h2>
 <p>The app uses Google Play to check whether a newer version is available for your device and account. If one is available, the app may display a notice. Open Google Play opens the app's store page, where you can choose whether to update. Later closes the notice.</p>
 <p>According to Google, the update availability function processes device metadata, the application version, and information about installed modules and asset packs. Google Play handles this processing under its applicable terms and privacy information. The app does not provide your reflections, checklist selections or notes to this function.</p>
-<p>The app locally stores the version code and time of the most recently displayed update notice to avoid repeating it too often. Subsequent notices replace these values. They are removed when local app data is cleared and may be included in Android backup as described above.</p>
+<p>The app locally stores the version code and time of the most recently displayed update notice to avoid repeating it too often. Subsequent notices replace these values. 
+  They are removed when local app data is cleared.</p>
 <p>Further information: <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Google Play update data information</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
  <h2>5c. Manual backup and restore</h2>
 
 <p>You can save all reflections, including drafts, in an unencrypted JSON file. It contains entry IDs, dates or periods, completion status, the IDs of selected statements, notes, and creation and modification times. A checksum helps detect damaged files. It does not prevent unauthorised reading or deliberate changes.</p>
 
-<p>You choose the file and location in the Android file picker. Anyone with access to the file can read its contents. If you choose cloud storage, the provider may process the data under its own terms. We do not receive a copy. Deleting entries or uninstalling the app does not delete the file. Delete it separately where you saved it.</p>
+<p>You choose the file and location in the Android file picker. Anyone with access to the file can read its contents. 
+  If you choose cloud storage, the provider may process the data under its own terms. We do not receive a copy. Deleting entries or uninstalling the app does not delete the file. 
+  Delete it separately where you saved it.</p>
 
-<p>When you restore a backup, the app reads and checks the selected file on your device and shows a preview. Only after you confirm does the app add new entries without conflicts to the local database. Sections 3 to 5 apply to these entries. Existing entries are not overwritten.</p>
+<p>When you restore a backup, the app reads and checks the selected file on your device and shows a preview. 
+  Only after you confirm does the app add new entries without conflicts to the local database. Sections 3 to 5 apply to these entries. Existing entries are not overwritten.</p>
 
 <p>To show backup status, the app stores the time of the last backup and digital fingerprints of the backed-up entries locally. 
-  Deleting individual reflections does not immediately remove their digital fingerprints from the backup status. These are replaced when you successfully create a new backup or removed when you clear the app’s data. 
-  Android backups may include them. The time shown does not confirm that the file is still available.</p>   
+  Deleting individual reflections does not immediately remove their digital fingerprints from the backup status. 
+  These are replaced when you successfully create a new backup or removed when you clear the app’s data. The time shown does not confirm that the file is still available.</p>   
     
     <h2>6. Our legal-information website</h2>
 
