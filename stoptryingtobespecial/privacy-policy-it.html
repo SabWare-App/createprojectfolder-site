@@ -156,9 +156,13 @@
 
     <h2>4. Backup di Android e trasferimento tra dispositivi</h2>
 
-    <p>Attualmente l’app consente l’uso delle funzioni di backup del sistema operativo Android. A seconda del dispositivo, del fornitore del sistema, dell’account e delle impostazioni, Android può includere il database e le preferenze dell’app in un backup nel cloud o trasferirli su un altro dispositivo.</p>
+    <p>Nelle versioni dell’app che consentono il backup e il ripristino manuali, Android può salvare automaticamente nel cloud tre impostazioni: il tema, l’accettazione delle condizioni d’uso e i progressi nella visita guidata. Se usi il servizio di backup di Google, il backup può essere associato al tuo Account Google.</p>
 
-    <p>Sui dispositivi che utilizzano il servizio di backup di Google, i dati possono essere archiviati nello spazio associato al tuo Account Google. Altri produttori possono offrire servizi propri di trasferimento o backup.</p>
+<p>L’app esclude dal backup automatico di Android nel cloud le tue riflessioni, comprese le bozze, i punti selezionati e le note. Sono esclusi anche i dati relativi alle esportazioni in formato testo, ai backup manuali e agli avvisi di aggiornamento. I backup precedenti possono ancora contenere informazioni personali.</p>
+
+<p>Per poter ripristinare le tue riflessioni anche senza il vecchio dispositivo, crea un backup manuale in formato JSON e conservalo in un luogo privato a cui puoi accedere anche senza quel dispositivo (sezione 5c). Decidi tu se salvare il file nel cloud.</p>
+
+<p>Durante il trasferimento diretto dei dati a un altro dispositivo, Android può trasferire anche le tue riflessioni e le tue note, a seconda della versione del sistema operativo, del dispositivo e delle impostazioni. Alcuni produttori offrono servizi propri per il trasferimento o il backup dei dati.</p>
 
     <p>Queste funzioni sono fornite dal sistema operativo o dal gestore della piattaforma interessata. L’app non ci dà accesso al tuo backup. La disponibilità, la frequenza, la durata di conservazione e la possibilità di ripristinare il backup dipendono dal servizio utilizzato. Non possiamo garantire che un backup esista o sia ripristinabile.</p>
 
@@ -176,28 +180,50 @@
 
     <h2>5a. Esportazione in formato testo</h2>
     
-  <p>Puoi esportare una singola riflessione oppure selezionarne diverse e riunirle in un unico file di testo semplice. Per ogni riflessione, il file contiene il giorno o il periodo, lo stato di completamento, i punti selezionati con la numerazione e il testo originali e l’eventuale nota. Scegli il nome del file e dove salvarlo tramite la finestra di selezione dei file di Android.</p>
-<p>Durante la preparazione e il salvataggio del file, l’app conserva temporaneamente nella propria cache privata il contenuto da esportare, gli identificativi delle relative riflessioni e le impronte digitali dei contenuti. Di norma elimina queste copie al termine dell’operazione o in caso di annullamento. Se l’operazione si interrompe, le copie residue possono rimanere nella cache finché l’app o Android non le eliminano. Quando prepara una nuova esportazione, l’app elimina le copie residue che risalgono a più di 24 ore prima.</p>
-<p>Dopo un’esportazione riuscita, l’app registra in locale, per ogni riflessione inclusa, la data e l’ora dell’esportazione e un’impronta digitale del contenuto. Questi dati vengono conservati insieme alla riflessione finché non la elimini o finché non vengono cancellati i dati locali dell’app. Una successiva esportazione può sostituirli. Consentono all’app di distinguere una versione esportata ancora attuale da una modificata dopo l’esportazione. Non confermano che il file esportato esista ancora. Il backup di Android può includere queste registrazioni del database, come descritto nella sezione 4.</p>
+  <p>Puoi esportare una singola riflessione oppure selezionarne diverse e riunirle in un unico file di testo semplice. 
+    Per ogni riflessione, il file contiene il giorno o il periodo, lo stato di completamento, i punti selezionati con la numerazione e il testo originali e l’eventuale nota. 
+    Scegli il nome del file e dove salvarlo tramite la finestra di selezione dei file di Android.</p>
+<p>Durante la preparazione e il salvataggio del file, l’app conserva temporaneamente nella propria cache privata il contenuto da esportare, 
+  gli identificativi delle relative riflessioni e le impronte digitali dei contenuti. Di norma elimina queste copie al termine dell’operazione o in caso di annullamento. 
+  Se l’operazione si interrompe, le copie residue possono rimanere nella cache finché l’app o Android non le eliminano. 
+  Quando prepara una nuova esportazione, l’app elimina le copie residue che risalgono a più di 24 ore prima.</p>
+<p>Dopo un’esportazione riuscita, l’app registra in locale, per ogni riflessione inclusa, la data e l’ora dell’esportazione e un’impronta digitale del contenuto. 
+  Questi dati vengono conservati insieme alla riflessione finché non la elimini o finché non vengono cancellati i dati locali dell’app. Una successiva esportazione può sostituirli. 
+  Consentono all’app di distinguere una versione esportata ancora attuale da una modificata dopo l’esportazione. Non confermano che il file esportato esista ancora.</p>
 <p>Sei tu ad avviare l’esportazione. Nella misura in cui il RGPD si applica a questo trattamento di cui siamo titolari, la base giuridica è l’art. 6, par. 1, lett. b), del RGPD: fornirti la funzione di esportazione richiesta e le informazioni sul relativo stato. Né i contenuti esportati né le registrazioni sullo stato dell’esportazione vengono inviati a un server dell’app gestito da noi.</p>
 <p>Se scegli un servizio di archiviazione nel cloud, il fornitore può ricevere e trattare i contenuti esportati secondo le proprie condizioni e la propria informativa sulla privacy. Il file viene salvato al di fuori dell’area di archiviazione privata dell’app. Chiunque vi abbia accesso potrebbe leggere i punti che hai selezionato e le tue note. Gestisci l’accesso al file e la sua eliminazione nel servizio di archiviazione scelto. L’eliminazione delle riflessioni o la disinstallazione dell’app non cancellano automaticamente i file esportati.</p>
 <p>I file di testo esportati sono copie leggibili che al momento non possono essere reimportate nell’app.</p>
 
     <h2>5b. Avvisi di aggiornamento di Google Play</h2>
-<p>L’app utilizza Google Play per verificare se è disponibile una versione più recente per il tuo dispositivo e il tuo account. In caso affermativo, l’app può mostrarti un avviso. «Apri Google Play» apre la pagina dell’app nello store, dove puoi decidere se aggiornarla. «Più tardi» chiude l’avviso.</p>
-<p>Secondo Google, la funzione che verifica la disponibilità degli aggiornamenti tratta i metadati del dispositivo, la versione dell’applicazione e informazioni sui moduli e sui pacchetti di risorse installati. Google Play gestisce questo trattamento in base alle condizioni e all’informativa sulla privacy applicabili. L’app non trasmette a questa funzione le tue riflessioni, i punti selezionati o le tue note.</p>
-<p>Per evitare di ripetere troppo spesso l’avviso, l’app memorizza in locale il codice della versione a cui si riferisce l’ultimo avviso di aggiornamento visualizzato e il momento in cui è stato mostrato. Gli avvisi successivi sostituiscono questi valori. I dati vengono eliminati quando si cancellano i dati locali dell’app e possono essere inclusi nel backup di Android come descritto sopra.</p>
+<p>L’app utilizza Google Play per verificare se è disponibile una versione più recente per il tuo dispositivo e il tuo account. In caso affermativo, l’app può mostrarti un avviso. 
+  «Apri Google Play» apre la pagina dell’app nello store, dove puoi decidere se aggiornarla. «Più tardi» chiude l’avviso.</p>
+<p>Secondo Google, la funzione che verifica la disponibilità degli aggiornamenti tratta i metadati del dispositivo, 
+  la versione dell’applicazione e informazioni sui moduli e sui pacchetti di risorse installati. 
+  Google Play gestisce questo trattamento in base alle condizioni e all’informativa sulla privacy applicabili. L’app non trasmette a questa funzione le tue riflessioni, i punti selezionati o le tue note.</p>
+<p>Per evitare di ripetere troppo spesso l’avviso, l’app memorizza in locale il codice della versione a cui si riferisce l’ultimo avviso di aggiornamento visualizzato 
+  e il momento in cui è stato mostrato. Gli avvisi successivi sostituiscono questi valori. 
+  I dati vengono eliminati quando si cancellano i dati locali dell’app.</p>
 <p>Per saperne di più: <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">informazioni sui dati trattati per gli aggiornamenti di Google Play</a> e <a href="https://policies.google.com/privacy">Informativa sulla privacy di Google</a>.</p>
 
 <h2>5c. Backup manuale e ripristino</h2>
 
-<p>Puoi salvare tutte le riflessioni, comprese le bozze, in un file JSON non crittografato. Il file contiene gli identificativi delle riflessioni, le date o i periodi, lo stato di completamento, gli identificativi delle affermazioni selezionate, le note e le date e gli orari di creazione e modifica. Una somma di controllo aiuta a rilevare eventuali danni al file. Non protegge dalla lettura non autorizzata né da modifiche intenzionali.</p>
+<p>Puoi salvare tutte le riflessioni, comprese le bozze, in un file JSON non crittografato. 
+  Il file contiene gli identificativi delle riflessioni, le date o i periodi, lo stato di completamento, gli identificativi delle affermazioni selezionate, 
+  le note e le date e gli orari di creazione e modifica. Una somma di controllo aiuta a rilevare eventuali danni al file. 
+  Non protegge dalla lettura non autorizzata né da modifiche intenzionali.</p>
 
-<p>Scegli il file e la posizione di salvataggio tramite il selettore di file di Android. Chiunque abbia accesso al file può leggerne il contenuto. Se scegli un servizio di archiviazione cloud, il fornitore può trattare i dati secondo le proprie condizioni. Noi non riceviamo alcuna copia. L’eliminazione delle riflessioni o la disinstallazione dell’app non comporta la cancellazione del file. Devi eliminarlo separatamente dalla posizione in cui lo hai salvato.</p>
+<p>Scegli il file e la posizione di salvataggio tramite il selettore di file di Android. Chiunque abbia accesso al file può leggerne il contenuto. 
+  Se scegli un servizio di archiviazione cloud, il fornitore può trattare i dati secondo le proprie condizioni. Noi non riceviamo alcuna copia. 
+  L’eliminazione delle riflessioni o la disinstallazione dell’app non comporta la cancellazione del file. Devi eliminarlo separatamente dalla posizione in cui lo hai salvato.</p>
 
-<p>Durante il ripristino, l’app legge e verifica il file selezionato sul tuo dispositivo e mostra un’anteprima. Solo dopo la tua conferma vengono aggiunte al database locale le nuove riflessioni prive di conflitti. A queste riflessioni si applicano le sezioni da 3 a 5. Le riflessioni esistenti non vengono sovrascritte.</p>
+<p>Durante il ripristino, l’app legge e verifica il file selezionato sul tuo dispositivo e mostra un’anteprima. 
+  Solo dopo la tua conferma vengono aggiunte al database locale le nuove riflessioni prive di conflitti. 
+  A queste riflessioni si applicano le sezioni da 3 a 5. Le riflessioni esistenti non vengono sovrascritte.</p>
 
-<p>Per visualizzare lo stato del backup, l’app memorizza localmente la data e l’ora dell’ultimo backup e le impronte digitali delle riflessioni salvate. Quando elimini singole riflessioni, le relative impronte digitali rimangono inizialmente memorizzate. Vengono sostituite al successivo aggiornamento riuscito dello stato del backup oppure rimosse quando cancelli i dati dell’app. Le informazioni sullo stato del backup possono essere incluse anche nei backup di Android. La data e l’ora visualizzate non confermano che il file di backup sia ancora disponibile.</p>
+<p>Per visualizzare lo stato del backup, l’app memorizza localmente la data e l’ora dell’ultimo backup e le impronte digitali delle riflessioni salvate. 
+  Quando elimini singole riflessioni, le relative impronte digitali rimangono inizialmente memorizzate. 
+  Vengono sostituite al successivo aggiornamento riuscito dello stato del backup oppure rimosse quando cancelli i dati dell’app. 
+  La data e l’ora visualizzate non confermano che il file di backup sia ancora disponibile.</p>
     
     <h2>6. Il nostro sito di informazioni legali</h2>
 
