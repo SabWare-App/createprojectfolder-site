@@ -160,9 +160,13 @@
 
     <h2>4. Android-Sicherungen und Geräteübertragung</h2>
 
-    <p>Die App lässt derzeit die Sicherungsfunktionen des Android-Betriebssystems zu. Abhängig von Gerät, Systemanbieter, Konto und Einstellungen kann Android die Datenbank und Einstellungen der App in eine Cloud-Sicherung aufnehmen oder auf ein anderes Gerät übertragen.</p>
+    <p>Bei App-Versionen mit der Funktion „Sichern &amp; wiederherstellen“ kann Android drei Einstellungen automatisch in der Cloud sichern: das Farbschema, die Zustimmung zu den Nutzungsbedingungen und den Stand der Einführungstour. Wenn du den Sicherungsdienst von Google nutzt, kann diese Sicherung mit deinem Google-Konto verknüpft sein.</p>
 
-    <p>Auf Geräten mit Googles Sicherungsdienst kann dies eine mit deinem Google-Konto verknüpfte Speicherung umfassen. Andere Hersteller bieten möglicherweise eigene Dienste für Übertragungen oder Sicherungen an.</p>
+<p>Die App schließt deine Reflexionen einschließlich Entwürfen, markierten Punkten und Notizen von der automatischen Cloud-Sicherung durch Android aus. Das gilt auch für die Angaben zu Textexporten, manuellen Sicherungen und Update-Hinweisen. Ältere Sicherungen können noch persönliche Inhalte enthalten.</p>
+
+<p>Wenn du deine Reflexionen unabhängig vom alten Gerät wiederherstellen möchtest, erstelle eine manuelle JSON-Sicherung und bewahre sie an einem privaten Ort auf, auf den du auch ohne das alte Gerät zugreifen kannst (Abschnitt 5c). Ob du dafür einen Cloud-Speicher nutzt, entscheidest du selbst.</p>
+
+<p>Bei einem direkten Wechsel auf ein anderes Gerät kann Android je nach Systemversion, Gerät und Einstellungen auch deine Reflexionen und Notizen übertragen. Manche Hersteller bieten eigene Übertragungs- oder Sicherungsdienste an.</p>
 
     <p>Diese Funktionen werden vom Betriebssystem oder dem jeweiligen Plattformanbieter bereitgestellt. Über die App erhalten wir keinen Zugriff auf deine Sicherung. Verfügbarkeit, Zeitpunkt, Aufbewahrung und Wiederherstellung hängen vom jeweiligen Dienst ab. Wir können nicht garantieren, dass eine Sicherung vorhanden ist oder wiederhergestellt werden kann.</p>
 
@@ -180,17 +184,29 @@
 
     <h2>5a. Textexporte</h2>
     
-  <p>Du kannst eine Reflexion exportieren oder mehrere Reflexionen für eine gemeinsame Textdatei auswählen. Die Datei enthält für jeden Eintrag den Tag oder Zeitraum, den Abschlussstatus, die ausgewählten Checklistenpunkte mit ihren ursprünglichen Nummern und Texten sowie eine gegebenenfalls vorhandene Notiz. Dateiname und Speicherort wählst du über die Android-Dateiauswahl.</p>
-<p>Während der Vorbereitung und Speicherung legt die App den Exportinhalt sowie die zugehörigen Eintragskennungen und digitalen Inhaltsfingerabdrücke vorübergehend in ihrem privaten Zwischenspeicher ab. Nach Abschluss oder Abbruch entfernt sie diese Kopien normalerweise. Nach einer Unterbrechung verbliebene Kopien können bestehen bleiben, bis die App oder Android sie löscht. Bei der Vorbereitung eines weiteren Exports entfernt die App zurückgebliebene Kopien, die älter als 24 Stunden sind.</p>
-<p>Nach einem erfolgreichen Export speichert die App für jeden enthaltenen Eintrag den Exportzeitpunkt und einen digitalen Inhaltsfingerabdruck lokal. Diese Angaben bleiben beim Eintrag gespeichert, bis er gelöscht oder die lokalen App-Daten entfernt werden. Ein späterer Export kann sie ersetzen. Damit unterscheidet die App zwischen einer exportierten aktuellen Fassung und einem seit dem Export geänderten Inhalt. Die Angaben bestätigen nicht, dass die exportierte Datei noch existiert. Android-Sicherungen können diese Datenbankeinträge einschließen, wie in Abschnitt 4 beschrieben.</p>
+  <p>Du kannst eine Reflexion exportieren oder mehrere Reflexionen für eine gemeinsame Textdatei auswählen. 
+    Die Datei enthält für jeden Eintrag den Tag oder Zeitraum, den Abschlussstatus, 
+    die ausgewählten Checklistenpunkte mit ihren ursprünglichen Nummern und Texten sowie eine gegebenenfalls vorhandene Notiz. 
+    Dateiname und Speicherort wählst du über die Android-Dateiauswahl.</p>
+<p>Während der Vorbereitung und Speicherung legt die App den Exportinhalt sowie die zugehörigen Eintragskennungen und digitalen Inhaltsfingerabdrücke 
+  vorübergehend in ihrem privaten Zwischenspeicher ab. Nach Abschluss oder Abbruch entfernt sie diese Kopien normalerweise. 
+  Nach einer Unterbrechung verbliebene Kopien können bestehen bleiben, bis die App oder Android sie löscht. 
+  Bei der Vorbereitung eines weiteren Exports entfernt die App zurückgebliebene Kopien, die älter als 24 Stunden sind.</p>
+<p>Nach einem erfolgreichen Export speichert die App für jeden enthaltenen Eintrag den Exportzeitpunkt und einen digitalen Inhaltsfingerabdruck lokal. 
+  Diese Angaben bleiben beim Eintrag gespeichert, bis er gelöscht oder die lokalen App-Daten entfernt werden. Ein späterer Export kann sie ersetzen. 
+  Damit unterscheidet die App zwischen einer exportierten aktuellen Fassung und einem seit dem Export geänderten Inhalt. 
+  Die Angaben bestätigen nicht, dass die exportierte Datei noch existiert.</p>
 <p>Du löst den Export selbst aus. Soweit die DSGVO auf diese Verarbeitung in unserer Verantwortung anwendbar ist, ist Artikel 6 Absatz 1 Buchstabe b die Rechtsgrundlage: die Bereitstellung der von dir angeforderten Exportfunktion und ihrer Statusinformationen. Weder der Export noch der Exportstatus werden an einen von uns betriebenen App-Server gesendet.</p>
 <p>Wenn du einen Cloud-Speicheranbieter auswählst, kann dieser den exportierten Inhalt nach seinen eigenen Bedingungen und Datenschutzhinweisen empfangen und verarbeiten. Die erzeugte Datei liegt außerhalb des privaten App-Speichers. Personen mit Zugriff auf die Datei können möglicherweise deine Auswahlen und Notizen lesen. Verwalte Zugriff und Löschung im gewählten Speicherdienst. Das Löschen von Einträgen oder die Deinstallation der App löscht exportierte Dateien nicht automatisch.</p>
 <p>Textexporte sind lesbare Kopien und können derzeit nicht wieder in die App importiert werden.</p>
 
     <h2>5b. Update-Hinweise über Google Play</h2>
 <p>Die App prüft über Google Play, ob für dein Gerät und Konto eine neuere Version verfügbar ist. Falls ja, kann die App einen Hinweis anzeigen. „Google Play öffnen“ öffnet die Store-Seite der App. Dort kannst du entscheiden, ob du aktualisieren möchtest. „Später“ schließt den Hinweis.</p>
-<p>Nach Angaben von Google verarbeitet die Funktion zur Prüfung verfügbarer Updates Gerätemetadaten, die App-Version und Informationen über installierte Module und Asset-Pakete. Google Play verarbeitet diese Daten nach seinen geltenden Bedingungen und Datenschutzhinweisen. Die App stellt dieser Funktion weder deine Reflexionen noch deine Checklisten-Auswahl oder Notizen zur Verfügung.</p>
-<p>Damit der Hinweis nicht zu häufig erscheint, speichert die App lokal den Versionscode und Zeitpunkt des zuletzt angezeigten Update-Hinweises. Spätere Hinweise ersetzen diese Werte. Beim Löschen lokaler App-Daten werden sie entfernt. Sie können wie oben beschrieben in Android-Sicherungen enthalten sein.</p>
+<p>Nach Angaben von Google verarbeitet die Funktion zur Prüfung verfügbarer Updates Gerätemetadaten, die App-Version und Informationen über installierte Module und Asset-Pakete. 
+  Google Play verarbeitet diese Daten nach seinen geltenden Bedingungen und Datenschutzhinweisen. 
+  Die App stellt dieser Funktion weder deine Reflexionen noch deine Checklisten-Auswahl oder Notizen zur Verfügung.</p>
+<p>Damit der Hinweis nicht zu häufig erscheint, speichert die App lokal den Versionscode und Zeitpunkt des zuletzt angezeigten Update-Hinweises. 
+  Spätere Hinweise ersetzen diese Werte. Beim Löschen lokaler App-Daten werden sie entfernt.</p>
 <p>Weitere Informationen: <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Googles Angaben zu Daten bei App-Updates</a> und <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
 
     <h2>5c. Manuelle Sicherung und Wiederherstellung</h2>
